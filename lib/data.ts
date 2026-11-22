@@ -3,7 +3,7 @@ export const CONTACT = {
   phone: "+254 713 182853",
   locations: ["Nyeri, Kenya", "Nairobi, Kenya"],
   handle: "@futurelabsafrica",
-  inquiryEndpoint: "https://fla-backend-f150.onrender.com/api/inquiry",
+  inquiryEndpoint: "/api/inquiry",
 };
 
 export const NAV = [

@@ -22,14 +22,18 @@ export function InquiryForm() {
       organization: val("organization") || "—",
       interest: val("interest"),
       message: val("message") || "—",
+      website: val("website"),
     };
 
     setStatus({ kind: "sending" });
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 20_000);
     try {
       const res = await fetch(CONTACT.inquiryEndpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
+        signal: controller.signal,
       });
       const result = await res.json();
       if (!res.ok || !result.success) throw new Error(result.error || "Something went wrong.");
@@ -38,11 +42,14 @@ export function InquiryForm() {
     } catch (err) {
       console.error(err);
       setStatus({ kind: "error" });
+    } finally {
+      clearTimeout(timer);
     }
   }
 
   return (
     <form className="form" onSubmit={onSubmit}>
+      <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="form__hp" />
       <div className="form__grid">
         <label>
           First Name *
