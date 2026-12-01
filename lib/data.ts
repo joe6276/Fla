@@ -64,10 +64,10 @@ export const INSTITUTIONS = [
 ];
 
 export const MOMENTS = [
-  { src: "/images/partnership-photo-1.JPG", title: "MOU Signing Ceremonies", text: "Formalizing partnerships with leading institutions" },
-  { src: "/images/partnership-photo-2.jpeg", title: "Hands-On Training", text: "Students engaged in practical tech learning" },
+  { src: "/images/mou-signing.jpg", title: "MOU Signing Ceremonies", text: "Formalizing partnerships with leading institutions" },
+  { src: "/images/dummy-training.jpg", title: "Hands-On Training", text: "Students engaged in practical tech learning" },
   { src: "/images/partnership-photo-3.jpg", title: "Graduation & Success", text: "Celebrating our graduates' achievements" },
-  { src: "/images/partnership-photo-4.jpg", title: "Community Impact", text: "Extending tech education to different communities" },
+  { src: "/images/dummy-community.jpg", title: "Community Impact", text: "Extending tech education to different communities" },
 ];
 
 export const COMPANIES = [
@@ -80,10 +80,9 @@ export const COMPANIES = [
 export const TEAM = [
   { name: "Allan Maina Mwangi", role: "Managing Director", photo: "/images/md.jpeg", position: "64% top", bio: "Oversees day-to-day operations, implements company strategy, and ensures business objectives are achieved efficiently." },
   { name: "Captain John Mukoma", role: "Director", photo: "/images/director-portrait.jpg", bio: "Provides independent leadership to the board, coordinates board activities, and ensures effective governance and oversight." },
-  { name: "Jonathan Ndambuki", role: "Chief Executive Officer", photo: "/images/ceo-square.jpg", bio: "Provides strategic leadership, drives growth, and ensures the company's vision is executed effectively across all operations." },
   { name: "Daniel Kitheka", role: "Head of Training", photo: "/images/daniel.jpg", bio: "Leads staff development by designing, implementing, and overseeing training programs to build skills and boost performance." },
   { name: "Kenneth Karani", role: "Technical Trainer", photo: "/images/ken.jpg", bio: "Delivers hands-on technical training in software development, guiding learners from fundamentals to real-world projects." },
-  { name: "Rose Nyokabi", role: "Customer Service Trainer", photo: "/images/rose-placeholder.svg", bio: "Trains learners in customer care and communication skills, preparing them to deliver outstanding service experiences." },
+  { name: "Rose Nyokabi", role: "Customer Service Trainer", photo: "/images/rose.jpg", bio: "Trains learners in customer care and communication skills, preparing them to deliver outstanding service experiences." },
 ];
 
 export const INTERESTS = [

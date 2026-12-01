@@ -115,7 +115,7 @@ em { font-style: normal; color: var(--lime); }
   position: relative; aspect-ratio: 6 / 5; border-radius: 28px; overflow: hidden;
   border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0,0,0,.5);
 }
-.hero__photo img { object-fit: cover; object-position: 72% 35%; filter: none; }
+.hero__photo img { object-fit: cover; object-position: center; filter: none; }
 .hero__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(155deg, rgba(31,79,224,.28) 0%, rgba(31,79,224,.06) 45%, transparent 65%), linear-gradient(180deg, transparent 72%, rgba(3,8,35,.5)); mix-blend-mode: normal; }
 .hero__visual::before { content: ""; position: absolute; inset: -8% -6% -6% 8%; background: radial-gradient(closest-side, rgba(57,245,58,.28), transparent 70%); filter: blur(30px); z-index: 0; }
 .hero__photo { z-index: 1; }
@@ -199,7 +199,8 @@ em { font-style: normal; color: var(--lime); }
 .more strong { color: var(--white); }
 
 /* team */
-.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
+.team { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.75rem; }
+.team > * { flex: 0 0 calc((100% - 3.5rem) / 3); }
 .member { height: 100%; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--card); transition: transform .3s, border-color .3s; }
 .member:hover { transform: translateY(-5px); border-color: var(--lime); }
 .member__photo { position: relative; aspect-ratio: 1 / 1; background: var(--royal); }
@@ -208,8 +209,8 @@ em { font-style: normal; color: var(--lime); }
 .member h3 { font-size: 1.25rem; margin-bottom: .2rem; }
 .member__role { display: block; color: var(--lime); font-size: .72rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; margin-bottom: .9rem; }
 .member p { color: var(--muted); font-size: .9rem; }
-@media (max-width: 1000px) { .team { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 640px) { .team { grid-template-columns: 1fr; } }
+@media (max-width: 1000px) { .team > * { flex-basis: calc((100% - 1.75rem) / 2); } }
+@media (max-width: 640px) { .team > * { flex-basis: 100%; } }
 
 /* enroll */
 .enroll { overflow: hidden; background: radial-gradient(800px 500px at 10% 0%, rgba(31,79,224,.4), transparent 60%), var(--navy); }

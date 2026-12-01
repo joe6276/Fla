@@ -42,7 +42,7 @@ export default function Home() {
 
             <div className="hero__visual">
               <div className="hero__photo">
-                <Image src="/images/hero-trainer-bright.jpg" alt="A Future Labs trainer guiding a student at a computer" fill priority sizes="(max-width: 900px) 100vw, 560px" />
+                <Image src="/images/dummy-hero.jpg" alt="Two people working through code at a computer" fill priority sizes="(max-width: 900px) 100vw, 560px" />
               </div>
               <div className="stat-block">
                 <strong>
@@ -130,7 +130,7 @@ export default function Home() {
               {MOMENTS.map((m, i) => (
                 <Reveal key={m.src} delay={i * 80} className={i === 0 ? "moment--wide" : ""}>
                   <figure className="moment">
-                    <Image src={m.src} alt={m.title} fill sizes="(max-width: 900px) 100vw, 50vw" />
+                    <Image src={m.src} alt={m.title} unoptimized={m.src.endsWith(".svg")} fill sizes="(max-width: 900px) 100vw, 50vw" />
                     <figcaption>
                       <h4>{m.title}</h4>
                       <p>{m.text}</p>
